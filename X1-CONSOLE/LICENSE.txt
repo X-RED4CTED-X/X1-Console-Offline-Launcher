@@ -1,0 +1,32 @@
+X1-CONSOLE — PRIVATE TESTING LICENSE
+Licensing and support: X-RED4CTED-X Development™
+Join the Discord server: https://discord.gg/2fD37Wmngu
+
+Copyright 2026 X-RED4CTED-X Gaming. All rights reserved in original X1-CONSOLE code and branding.
+
+X-RED4CTED-X Gaming grants the authorized recipient a limited, non-exclusive,
+non-transferable permission to run X1-CONSOLE on the device identified in the issued
+activation key, solely for private offline testing during the licensed period.
+
+No permission is granted to redistribute, publish, sell, sublicense, share activation
+keys, remove ownership notices, or use X1-CONSOLE as part of another distributed product.
+Any additional permission must be provided in writing by X-RED4CTED-X Gaming.
+
+X1-CONSOLE, X4, and X-RED4CTED-X names and branding remain with their respective owner.
+No ownership rights are transferred by delivery of a copy or an activation key.
+Mission files you supply remain yours or their respective owners'.
+
+DayZ, its engine, official maps, DLC, Steam, and third-party materials are not licensed
+under this document. Their original licenses and ownership remain applicable.
+X1-CONSOLE does not include the DayZ engine, official map assets, or console mission data.
+The recipient must obtain the required game and map/DLC rights independently.
+X1-CONSOLE is an independent testing tool, not a Bohemia Interactive or Valve product.
+
+The software is supplied AS IS, without warranties, to the extent permitted by law.
+Mandatory rights that applicable law does not permit to be excluded are unaffected.
+No permission to use trademarks beyond identifying this unmodified copy is granted.
+
+Activation uses an offline signed key bound to a hashed Windows device identity.
+No online activation service or background agent is included.
+
+

@@ -1,0 +1,6 @@
+Drop complete official console mission folders here, preserving their structure.
+Recognized suffixes: .chernarusplus, .enoch, .sakhal, .nasdara
+Each needs cfgeconomycore.xml and db/types.xml.
+Your XML/JSON originals are preserved. X1-CONSOLE supplies the runtime init.c.
+
+
