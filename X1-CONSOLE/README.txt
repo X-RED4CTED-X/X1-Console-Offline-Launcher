@@ -1,43 +1,35 @@
 X1-CONSOLE / X-RED4CTED-X Gaming
-Build X1.2.2 / licensed private offline mission testing.
-Read LICENSE.txt before use. This package keeps the existing offline device-bound activation.
+Build X1.2.2 / complete licensed recipient setup
 
-Extract the complete package into a writable local folder; keep LAUNCH.exe and LAUNCH.exe.sig together.
-Open LAUNCH.exe and request an activation key using the displayed device code.
-Licensing and support: https://discord.gg/2fD37Wmngu
+START HERE
+Extract the ENTIRE ZIP into a writable folder first. Open X1 Console.exe beside the X1-CONSOLE folder. Do not launch from inside the ZIP.
+The PlayStation-stamp EXE opens the choice panel directly. It finds the included signed X1 folder automatically. No shortcut arguments or companion files are needed beside X1 Console.exe.
 
-Provide your own complete official-map console mission folders inside XMISSIONSX.
-DayZ and the required map/DLC must be installed separately. No game, map, save or activation data is included.
-The launcher prepares runtime copies; original mission inputs remain unchanged.
-Stable and Experimental are selected by the X1 CONSOLE title banner.
-The build number opens offline DayZ Editor. Its required Workshop mods must be installed separately.
-The corporate banner opens community information; the X1 stamp exits the launcher.
+OPEN LAUNCHER starts the signed launcher and its normal device-bound activation screen.
+MISSION FILES opens the real XMISSIONSX folder for editing or FTP work.
+The PlayStation stamp closes the choice panel.
+HIDE X1 FOLDER checks or clears visibility of the selected X1 installation folder only. Nothing is moved or deleted.
+Click X1 / CONSOLE ACCESS at the bottom-left to choose a different X1 folder.
 
-In-game: ESC opens map travel; the current map is unavailable as a destination.
-OPTIONS opens settings, RESTART restarts this map, LAUNCHER returns to the desktop launcher.
-The X1 stamp closes the map menu. Controller menu navigation uses D-pad and confirm.
-BACKSPACE free camera, Y god mode, M map/teleport remain keyboard functions.
-Day/night settings and the simulated server clock are shared with launched offline missions.
-Per-map runtime storage can be cleared individually from the launcher.
+DESKTOP AND MOVING FILES
+Open X1 Console.exe once from the extracted setup. After that, you may move just X1 Console.exe to your desktop or another location; it remembers the selected X1 folder in your Windows account.
+Keep LAUNCH.exe and LAUNCH.exe.sig together inside X1-CONSOLE. Do not move the inner LAUNCH.exe to the desktop.
+If the installation folder moves, the stamp EXE asks you to locate it again. Mission files and saves stay with that folder.
+Deleting the stamp EXE does not delete the installation. Clear Hide X1 Folder to find and manage/remove the installation folder.
 
-Updates are supplied as one replacement download. Close DayZ and X1 before replacing the package.
-Keep any mission files or settings you want to retain separately. Request a new license when needed.
-No automatic updater is included. This program runs on Windows, not a PlayStation console.
+ACTIVATION AND GAME FILES
+Request a key using the device code displayed by the launcher.
+Licensing/support: https://discord.gg/2fD37Wmngu
+Read LICENSE.txt. The original offline device-bound license applies unchanged.
+DayZ and the required DLC must be installed separately. Supply complete mission files in XMISSIONSX. No game files, maps, saves, activation keys or OwnerKit are included.
 
-X1.2.2 includes the footer night-lighting selector: Map Default, Default (0), Darker Nights (1), Sakhal (2), Nasdara (3). The selected native preset applies at the next map launch; Map Default keeps the mission setting. It retains the current controller/menu fixes.
-Full physical Bluetooth control parity remains subject to in-game testing.
-
-
-DESKTOP CHOICE PANEL
-Create a desktop shortcut to LAUNCH.exe and append --desktop-menu to its Target.
-Keep LAUNCH.exe and LAUNCH.exe.sig in the installation folder. The shortcut offers Open Launcher or Mission Files; the PlayStation stamp closes it.
-If the installation moves, update the shortcut Target and Start in paths.
-Deleting the shortcut does not delete the installation.
+LAUNCHER FEATURES
+The title banner selects Stable or Experimental. The build number opens offline DayZ Editor when its required Workshop mods are installed. The corporate banner opens community information. The X1 stamp exits.
+Day/night multipliers and native night-lighting presets persist. Map Default preserves mission lighting; Default=0, Darker Nights=1, Sakhal=2, Nasdara=3. Preset changes apply on the next map launch.
+ESC opens map travel; the current map is unavailable. OPTIONS opens settings, RESTART restarts the map, LAUNCHER returns to the launcher. BACKSPACE freecam, Y god mode and M map/teleport remain keyboard functions.
+Physical Bluetooth console parity remains subject to in-game acceptance testing.
+The proposed intro animation/audio are not installed.
 
 FRESH DOWNLOAD TEST
-Close DayZ and all X1 windows before testing another copy; otherwise the existing instance is restored.
-A new extracted copy needs activation. Keep the old installation intact if retaining missions, saves or settings. Do not copy its Data folder into the test copy when checking first-run activation.
-The proposed intro animation/audio are not included.
-
-FOLDER VISIBILITY
-The opening choice panel includes Hide X1 folder. Check it to hide the installation folder; clear it to restore visibility. The current folder state is remembered. Files are not moved or deleted. Make the folder visible before managing or removing the installation. The desktop shortcut remains available while the folder is hidden.
+Close DayZ, all X1 launcher windows and older choice panels first. Keep the old installation as a backup. Extract this setup separately and open its X1 Console.exe; a complete bundle is selected ahead of an older remembered path.
+A fresh installation needs activation. Do not copy the old Data folder into the new copy when testing first-run activation. Keep any wanted missions and saves in your backup.

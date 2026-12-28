@@ -1,41 +1,41 @@
-# X1-CONSOLE â€” X1.2.2
+# X1-CONSOLE — X1.2.2 Complete Setup
 
-Licensed Windows launcher for private offline DayZ mission testing.
+[**Download the complete setup ZIP**](https://github.com/X-RED4CTED-X/X1-Console-Offline-Launcher/releases/download/v1.2.2-setup/X1-CONSOLE-X1.2.2-Setup.zip)
 
-## Download and start
+## Start here
 
-[Download the current package](https://github.com/X-RED4CTED-X/X1-Console-Offline-Launcher/releases/download/v1.2.2/X1-CONSOLE-X1.2.2.zip), extract the ZIP, then open `X1-CONSOLE/LAUNCH.exe`.
-Keep `LAUNCH.exe` and `LAUNCH.exe.sig` together. DayZ and the relevant DLC must be installed separately. Supply your own complete mission folders inside `XMISSIONSX`.
+1. Extract the **entire ZIP** into a writable folder first.
+2. Open **X1 Console.exe** — the PlayStation-stamp application beside the X1-CONSOLE folder.
+3. Choose **Open Launcher** or **Mission Files**. The stamp closes the panel.
 
-Activation and support: https://discord.gg/2fD37Wmngu
+The yellow X1-CONSOLE folder holds the program files; it is not the start button. No shortcut arguments or manual desktop setup are needed.
 
-## Desktop icon with two choices
+The stamp EXE finds the included signed launcher automatically. A fresh setup takes priority over any remembered older copy. Normal offline, device-bound activation remains required when starting the launcher.
 
-Create a desktop shortcut to `LAUNCH.exe`. In its Properties, append ` --desktop-menu` after the quoted executable path in Target. Keep the X1 folder in place while using this shortcut.
+## Desktop, folder location and visibility
 
-The stamp shortcut opens the included choice panel:
+After opening X1 Console.exe once from the extracted setup, you may move just that EXE to your desktop or another location. It remembers the X1 folder in your Windows account. Keep LAUNCH.exe and LAUNCH.exe.sig together inside X1-CONSOLE.
 
-- **Open Launcher** starts X1 or restores the existing instance.
-- **Mission Files** opens the real mission folder for editing or FTP use.
-- The PlayStation stamp closes the choice panel.
-- **Hide X1 folder** hides the installation folder when checked; clear it to make the folder visible again. The panel reads the current folder state whenever it opens. Nothing is deleted or moved.
+If the X1 folder moves, the stamp EXE asks you to locate it again. Click **X1 / CONSOLE ACCESS** at the bottom-left of the opening panel to select a different folder manually.
 
-The shortcut is separate from the program folder. Deleting the shortcut does not delete the installation, missions or saves. If you move the installation, update the shortcut target and Start in path.
+**Hide X1 Folder** hides only the linked installation folder. Clear it to make the folder visible again. No files are moved or deleted. Deleting the stamp EXE does not delete the installation. Clear the checkbox before managing/removing the program folder.
+
+**Mission Files** opens the real XMISSIONSX folder, suitable for editing and FTP transfers. Supply your own complete mission folders there. DayZ and the required DLC must be installed separately.
 
 ## Verify a fresh download
 
-Close DayZ and every running X1 window first. Move or retain your previous installation as a backup, then extract this download into a separate writable folder and open its own `LAUNCH.exe`. A fresh copy needs activation. Moving an existing complete installation retains its Data folder and license.
+Close DayZ, every X1 launcher window and any older choice panel first. Keep the old installation as a backup. Extract this complete setup separately and open its own **X1 Console.exe**. A fresh copy needs activation; do not copy the old Data folder into the new copy when testing first-run activation.
 
-Do not copy your previous Data folder into the fresh copy if you want to test the first-run activation process. Keep any mission files and saves you want to retain safely in the old installation.
+## Included features
 
-## This build
+The complete setup includes the branded opening panel, both launch/file choices, hide/show checkbox, PlayStation-stamp icon, persistent native night lighting presets, and the current map-menu/controller updates. Physical Bluetooth console parity still requires in-game acceptance testing.
 
-X1.2.2 includes the branded desktop choice panel, PlayStation stamp executable icon, persistent native night-lighting presets, and the current map-menu/controller updates. The selected lighting preset takes effect at the next map launch. Physical Bluetooth control parity still requires in-game acceptance testing.
+The proposed intro animation and audio are **not installed**.
 
-The proposed animated intro and audio are not installed in this release.
+## Licensing and updates
 
-## License and updates
+Licensing/support: https://discord.gg/2fD37Wmngu
 
-This is the licensed recipient package, not an open-source release. The existing device-bound offline activation and private-testing license apply. See `X1-CONSOLE/LICENSE.txt`.
+This is the licensed recipient package, not an open-source release. See X1-CONSOLE/LICENSE.txt. Existing offline, device-bound activation is unchanged. Updates use one replacement download; no automatic updater is included.
 
-Updates use one replacement download. No automatic updater is included. No activation keys, owner tools, private signing keys, game files, maps or saves are included.
+No OwnerKit, private signing keys, activation keys, game files, maps or saves are included. The root release-manifest.json records all six payload checksums.
