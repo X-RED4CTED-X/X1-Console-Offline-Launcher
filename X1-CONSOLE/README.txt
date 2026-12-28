@@ -1,68 +1,40 @@
-X1-CONSOLE / X-RED4CTED-X Gaming(TM)
-Build X1.2 / private offline mission testing. Read LICENSE.txt before use.
+X1-CONSOLE / X-RED4CTED-X Gaming
+Build X1.2.2 / licensed private offline mission testing.
+Read LICENSE.txt before use. This package keeps the existing offline device-bound activation.
 
-1. Extract the entire package to a writable local folder. Keep the EXE and SIG together.
-2. Put complete console mission folders in XMISSIONSX, for example:
-   XMISSIONSX/dayzOffline.chernarusplus
-   XMISSIONSX/dayzOffline.enoch
-   XMISSIONSX/dayzOffline.sakhal
-   XMISSIONSX/dayzOffline.nasdara
-   Other folder prefixes are supported; the final .world suffix must match.
-   X1-CONSOLE automatically recognizes offline-mode folders and gives them the
-   standard XOffline_MapX.<world> name. Chernarus and Livonia folder suffixes
-   are recognized as ChernarusPlus and Enoch. Mission file contents stay intact.
-   Conflicting folders are never merged or overwritten. One complete mission
-   per map is shown, with a clear notice when extra folders were preserved.
-3. Open LAUNCH.exe. Send its device code to X-RED4CTED-X Gaming, then paste the key
-   provided by the owner. The key is for this Windows installation only.
-   No init.c or BAT file is required in these console map folders. Startup is
-   embedded in the signed launcher and prepared only in its disposable runtime.
-4. Click a map card to launch its mission directly. Installed DayZ is detected from Steam.
-   If it is not detected, select the installed DayZ_x64.exe once.
+Extract the complete package into a writable local folder; keep LAUNCH.exe and LAUNCH.exe.sig together.
+Open LAUNCH.exe and request an activation key using the displayed device code.
+Licensing and support: https://discord.gg/2fD37Wmngu
 
-BACKSPACE = free camera on/off. WASD + mouse = fly/look. Q/Z = up/down. SHIFT = fast.
-Y = god mode on. Press Y again = off. Starts off. No menu.
-ON restores and maintains health, blood, shock, food, water and stamina; keeps
-temperature safe and clears bleeding/disease agents. The survival indicators
-are green while ON. A persistent GOD MODE ON marker confirms protection; OFF
-shows briefly and stops stat maintenance, restoring the previous damage setting.
-M = map. Double-click a destination to teleport. M, Esc or X closes the map.
-ESC = map-launcher device, limited to the four installed official maps.
-Choose a tile to close the current test and launch that map. RESTART starts a fresh
-test of this map; LAUNCHER returns to X1-CONSOLE. No character/gear transfer is performed.
-Freecam returns to the original player position. Normal inventory/settings remain.
+Provide your own complete official-map console mission folders inside XMISSIONSX.
+DayZ and the required map/DLC must be installed separately. No game, map, save or activation data is included.
+The launcher prepares runtime copies; original mission inputs remain unchanged.
+Stable and Experimental are selected by the X1 CONSOLE title banner.
+The build number opens offline DayZ Editor. Its required Workshop mods must be installed separately.
+The corporate banner opens community information; the X1 stamp exits the launcher.
 
-Current official maps: Chernarus, Livonia, Sakhal, Nasdara.
-The in-game map launcher uses two columns, with scrolling retained for expansion.
-Future mission suffixes are recognized when the matching DLC directory is present
-inside the installed game and its PBOs have DayZ signature sidecars. Workshop paths
-and third-party mod selections are never searched or mounted.
-The corresponding official PC game/DLC files must be installed to render the map.
-This Windows program does not run on Xbox or PlayStation.
+In-game: ESC opens map travel; the current map is unavailable as a destination.
+OPTIONS opens settings, RESTART restarts this map, LAUNCHER returns to the desktop launcher.
+The X1 stamp closes the map menu. Controller menu navigation uses D-pad and confirm.
+BACKSPACE free camera, Y god mode, M map/teleport remain keyboard functions.
+Day/night settings and the simulated server clock are shared with launched offline missions.
+Per-map runtime storage can be cleared individually from the launcher.
 
-Drop-file originals are never edited. X1-CONSOLE prepares a temporary mission copy and
-supplies its own minimal internal init.c. Your dropped init.c is not executed. XML, JSON,
-environment and other mission data are copied as supplied. Native gameplay JSON,
-CE and spawn-gear presets are loaded. No automatic repair, extraction, editors,
-Workshop mounting, Bob, companion, agents, player-transfer or helper service runs.
-Old core/AI/helper/mod/cache/storage directories are excluded from preparation.
+Updates are supplied as one replacement download. Close DayZ and X1 before replacing the package.
+Keep any mission files or settings you want to retain separately. Request a new license when needed.
+No automatic updater is included. This program runs on Windows, not a PlayStation console.
 
-Exit DayZ normally to return to X1-CONSOLE. Temporary test-world storage is removed after
-the game exits, so changes to mission inputs are tested fresh on the next launch.
-Engine logs and license data remain in Data/Profiles and Data. Original mission
-files and the full X4 installation are not changed. Do not run two DayZ sessions.
-
-The loading screen uses the approved stencil map title and console subtitle, with
-the original corporate banner. Loading colors follow real engine progress.
-Day speed and night factor use console server behavior: night speed equals day
-speed multiplied by night factor. Defaults are 6 and 1; actual daylight/night
-durations depend on the terrain and calendar date. Values persist between launches.
-
-This lightweight package contains no map/mission data or DayZ engine binaries.
-Any unsupported custom assets referenced by mission files must be removed by their
-author; X1-CONSOLE deliberately does not load Workshop mods.
+X1.2.2 includes the footer night-lighting selector: Map Default, Default (0), Darker Nights (1), Sakhal (2), Nasdara (3). The selected native preset applies at the next map launch; Map Default keeps the mission setting. It retains the current controller/menu fixes.
+Full physical Bluetooth control parity remains subject to in-game testing.
 
 
+DESKTOP CHOICE PANEL
+Create a desktop shortcut to LAUNCH.exe and append --desktop-menu to its Target.
+Keep LAUNCH.exe and LAUNCH.exe.sig in the installation folder. The shortcut offers Open Launcher or Mission Files; the PlayStation stamp closes it.
+If the installation moves, update the shortcut Target and Start in paths.
+Deleting the shortcut does not delete the installation.
 
-
-
+FRESH DOWNLOAD TEST
+Close DayZ and all X1 windows before testing another copy; otherwise the existing instance is restored.
+A new extracted copy needs activation. Keep the old installation intact if retaining missions, saves or settings. Do not copy its Data folder into the test copy when checking first-run activation.
+The proposed intro animation/audio are not included.

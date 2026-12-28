@@ -1,0 +1,10 @@
+**/Data/
+**/OwnerKit/
+**/Issued/
+**/private.xml
+**/*.key
+**/*Authenticator*
+**/Source/
+**/Diagnostics/
+X1-CONSOLE/XMISSIONSX/*
+!X1-CONSOLE/XMISSIONSX/DROP-MISSIONS-HERE.txt
