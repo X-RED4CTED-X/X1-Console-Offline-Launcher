@@ -38,3 +38,6 @@ FRESH DOWNLOAD TEST
 Close DayZ and all X1 windows before testing another copy; otherwise the existing instance is restored.
 A new extracted copy needs activation. Keep the old installation intact if retaining missions, saves or settings. Do not copy its Data folder into the test copy when checking first-run activation.
 The proposed intro animation/audio are not included.
+
+FOLDER VISIBILITY
+The opening choice panel includes Hide X1 folder. Check it to hide the installation folder; clear it to restore visibility. The current folder state is remembered. Files are not moved or deleted. Make the folder visible before managing or removing the installation. The desktop shortcut remains available while the folder is hidden.

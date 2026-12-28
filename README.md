@@ -1,4 +1,4 @@
-# X1-CONSOLE — X1.2.2
+# X1-CONSOLE â€” X1.2.2
 
 Licensed Windows launcher for private offline DayZ mission testing.
 
@@ -18,6 +18,7 @@ The stamp shortcut opens the included choice panel:
 - **Open Launcher** starts X1 or restores the existing instance.
 - **Mission Files** opens the real mission folder for editing or FTP use.
 - The PlayStation stamp closes the choice panel.
+- **Hide X1 folder** hides the installation folder when checked; clear it to make the folder visible again. The panel reads the current folder state whenever it opens. Nothing is deleted or moved.
 
 The shortcut is separate from the program folder. Deleting the shortcut does not delete the installation, missions or saves. If you move the installation, update the shortcut target and Start in path.
 
