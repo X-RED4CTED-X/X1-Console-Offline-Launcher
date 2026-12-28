@@ -4,7 +4,7 @@ Licensed Windows launcher for private offline DayZ mission testing.
 
 ## Download and start
 
-[Download the current package](https://github.com/X-RED4CTED-X/X1-Console-Offline-Launcher/archive/refs/heads/main.zip), extract the ZIP, then open `X1-CONSOLE/LAUNCH.exe`.
+[Download the current package](https://github.com/X-RED4CTED-X/X1-Console-Offline-Launcher/releases/download/v1.2.2/X1-CONSOLE-X1.2.2.zip), extract the ZIP, then open `X1-CONSOLE/LAUNCH.exe`.
 Keep `LAUNCH.exe` and `LAUNCH.exe.sig` together. DayZ and the relevant DLC must be installed separately. Supply your own complete mission folders inside `XMISSIONSX`.
 
 Activation and support: https://discord.gg/2fD37Wmngu
